@@ -71,4 +71,4 @@ Firmware
 
 ### [Supported G-Code](https://github.com/Spark-Concepts/xPro-V5/wiki/Supported_G-Code)
 
-### [Customer Support](https://x-solutions.net/)
+### [Knowlege Base/Submit a Customer Support Ticket](https://x-solutions.net/)
