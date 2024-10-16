@@ -2,9 +2,17 @@
 
 ![CNC xPRO V5](https://github.com/Spark-Concepts/xPro-V5/blob/main/images/xproV5_iso.jpg?raw=true)
 
-This wiki is the CNC xPro-V5 user manual and hook-up guide. We (Spark Concepts) maintain it, but it's an open wiki. If you want to post wiki-type stuff, feel free to do it here. 
+Welcome to the CNC xPro-V5 User Manual and Hook-up Guide! This wiki is maintained by Spark Concepts, but it's an open resource—feel free to contribute any relevant information here.
 
-**COMING SOON (Sept 2023): Dedicated xPro hardware guide, issues, and ticketing system** *Please bear with us as we work hard during this transition period to iron out our ticketing and support system...* *Please know that we stand by the xPro and value your trust and confidence in us; we look forward to provide this much anticipated service to you very soon!* In the meantime if you need to contact us, please do so via the "Contact Us" link found on our website at [Spark-concepts.com](https://www.spark-concepts.com) 
+We're excited to introduce our new dedicated support platform, ***x-Solutions!*** This Knowledge Base and ticketing system is designed to give you quick access to troubleshooting tips and direct support for all your xPro needs.
+
+Please note that the Issues page here on GitHub is not actively monitored or used for customer support. For the best experience and assistance, we recommend using x-Solutions for any inquiries or troubleshooting.
+
+At Spark Concepts, we are committed to the quality and reliability of our products. Through x-Solutions, we aim to ensure you have all the resources and support necessary to make the most of your xPro.
+
+You can visit the xPro Knowledge Base and ticketing system here: [x-Solutions](https://x-solutions.net/).
+
+Thank you for choosing Spark Concepts!
 
 <!-- ### Getting Started and Basic Setup
 * [Hardware Description](https://github.com/Spark-Concepts/xPro-V5/wiki/Hardware-Description)
