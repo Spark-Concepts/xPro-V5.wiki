@@ -64,8 +64,6 @@ Firmware
    - [config.yaml](https://github.com/Spark-Concepts/xPro-V5/blob/main/FluidNC/config.yaml)
  - [Legacy GRBL_ESP32 firmware information](https://github.com/Spark-Concepts/xPro-V5/wiki/Checking_firmware_and_upgrading)
 
-### [**NEW** Upgrade to FluidNC](https://github.com/Spark-Concepts/xPro-V5/wiki/FluidNC-Firmware-Upgrade)
-
 ### [Troubleshooting](https://github.com/Spark-Concepts/xPro-V5/wiki/Troubleshooting)
  - [Console Startup Message](https://github.com/Spark-Concepts/xPro-V5/wiki/Troubleshooting#console-startup-message)
 
