@@ -59,11 +59,22 @@ Inside jumpers
  - [GPIO Logic](https://github.com/Spark-Concepts/xPro-V5/wiki/Front_Panel#doorestop)
  - [Limit Switch Logic](https://github.com/Spark-Concepts/xPro-V5/wiki/Rear_Panel#switch-types)
 
-Firmware
- - [Firmware Installation & Updates](https://github.com/Spark-Concepts/xPro-V5/wiki/FluidNC-Firmware-Upgrade)
-   - [config.yaml](https://github.com/Spark-Concepts/xPro-V5/blob/main/FluidNC/config.yaml)
- - [Factory firmware information](https://github.com/Spark-Concepts/xPro-V5/wiki/Checking_firmware_and_upgrading)
+### Firmware
+ - [Factory firmware](https://github.com/Spark-Concepts/xPro-V5/wiki/Checking_firmware_and_upgrading) information and installation
 
+### Alternate Firmware: FluidNC
+
+ - If you are looking to explore alternate firmware for your project, you may consider using **[FluidNC](https://github.com/bdring/FluidNC)**.
+  
+ ⚠️ **Important Notes:**
+  
+  > - This firmware is **not officially supported** by this project.
+  > - While FluidNC is widely used and well-documented, flashing it onto your device is entirely **at your own risk**.
+  > - We recommend thoroughly reviewing the FluidNC documentation and understanding the process before proceeding.
+  > - [FluidNC Installation](https://github.com/Spark-Concepts/xPro-V5/wiki/FluidNC-Firmware-Upgrade) and [config.yaml](https://github.com/Spark-Concepts/xPro-V5/blob/main/FluidNC/config.yaml)
+
+  🔗 [Learn more about FluidNC](https://github.com/bdring/FluidNC)
+ 
 ### [Troubleshooting](https://github.com/Spark-Concepts/xPro-V5/wiki/Troubleshooting)
  - [Console Startup Message](https://github.com/Spark-Concepts/xPro-V5/wiki/Troubleshooting#console-startup-message)
 
