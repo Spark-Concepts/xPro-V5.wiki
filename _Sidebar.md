@@ -60,7 +60,14 @@ Inside jumpers
  - [Limit Switch Logic](https://github.com/Spark-Concepts/xPro-V5/wiki/Rear_Panel#switch-types)
 
 ### Firmware
- - [Factory firmware](https://github.com/Spark-Concepts/xPro-V5/wiki/Checking_firmware_and_upgrading) information and installation
+ - [Factory firmware information and installation](https://github.com/Spark-Concepts/xPro-V5/wiki/Checking_firmware_and_upgrading)
+
+### [Troubleshooting](https://github.com/Spark-Concepts/xPro-V5/wiki/Troubleshooting)
+ - [Console Startup Message](https://github.com/Spark-Concepts/xPro-V5/wiki/Troubleshooting#console-startup-message)
+
+### [Supported G-Code](https://github.com/Spark-Concepts/xPro-V5/wiki/Supported_G-Code)
+
+### [Knowlege Base/Submit a Customer Support Ticket](https://x-solutions.net/)
 
 ### Alternate Firmware: FluidNC
 
@@ -74,10 +81,3 @@ Inside jumpers
   > - [FluidNC Installation](https://github.com/Spark-Concepts/xPro-V5/wiki/FluidNC-Firmware-Upgrade) and [config.yaml](https://github.com/Spark-Concepts/xPro-V5/blob/main/FluidNC/config.yaml)
 
   🔗 [Learn more about FluidNC](https://github.com/bdring/FluidNC)
- 
-### [Troubleshooting](https://github.com/Spark-Concepts/xPro-V5/wiki/Troubleshooting)
- - [Console Startup Message](https://github.com/Spark-Concepts/xPro-V5/wiki/Troubleshooting#console-startup-message)
-
-### [Supported G-Code](https://github.com/Spark-Concepts/xPro-V5/wiki/Supported_G-Code)
-
-### [Knowlege Base/Submit a Customer Support Ticket](https://x-solutions.net/)
