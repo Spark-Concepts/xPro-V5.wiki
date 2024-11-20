@@ -10,7 +10,7 @@ Source code can be found here: https://github.com/Spark-Concepts/xPro-V5-Firmwar
 
 **Default xProV5 firmware is:**  ***CNC_xPRO_V5_XYYZ_NO.bin*** *(this denoted a 3 axis dual Y motor machine, with a real-time selectable spindle (Laser, pwm, RS485), and a normally open door switch)*
 
-**The precompiled firmware is named to clearly identify specific compile time options** - _you can find the most ***up-to-date*** firmware here:_ https://github.com/Spark-Concepts/xPro-V5/tree/main/Firmware
+**The precompiled firmware is named to clearly identify specific compile time options** - _you can find the xProV5 firmware here:_ https://github.com/Spark-Concepts/xPro-V5/tree/main/Firmware
 
 ##Firmware naming convention 
 
